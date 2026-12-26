@@ -20,7 +20,7 @@ I believe every dataset has a story waiting to be discovered. 📊
 - 📊 Interested in data visualization, statistical analysis, and machine learning.
 - 🌱 Building my technical skills one project at a time.
 - 🎯 Working towards becoming a skilled Data Scientist.
-- 🎨 Outside tech, I enjoy singing, dancing, drawing, reading, and exploring new things.
+- 🎨 Outside tech, I enjoy singing, drawing, reading, and exploring new things.
 - 💡 Curious mind. Creative soul. Data-driven ambitions.
 
 ---
